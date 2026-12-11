@@ -1,6 +1,6 @@
 # Homework 3 – Survival Analysis
 
-In this homework, I analyze telecom customer churn using parametric survival models. I compare four distributions, select significant variables, calculate customer lifetime value (CLV), and estimate an annual retention budget.
+In this homework, I analyze telecom customer churn using parametric survival models. I compare four distributions, select significant variables, calculate customer lifetime value (CLV) and estimate an annual retention budget.
 
 ## Files
 
@@ -11,12 +11,14 @@ In this homework, I analyze telecom customer churn using parametric survival mod
 
 ## How to run
 
-Install the required libraries:
+Python 3.11 or newer is required by the specified dependencies.
 
-`pip install -r requirements.txt`
+Install the libraries using:
+
+`python -m pip install -r requirements.txt`
 
 Open `survival_analysis.ipynb` and run all cells in order.
 
 ## Results
 
-The Log-Normal AFT model was selected as the final model. Six significant variables were identified, and Plus service was found to be the most valuable customer category. Under the stated assumptions, the estimated annual retention budget limit is 96,760 AMD.
+Log-Normal was selected as the final model with six significant variables. Plus service was the most valuable customer category. Under the assumed churn risk threshold and campaign success rate, the estimated annual retention budget limit is 96,760 AMD. Different budget scenarios are also explored in the notebook.
